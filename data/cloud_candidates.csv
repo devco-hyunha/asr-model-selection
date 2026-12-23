@@ -1,0 +1,11 @@
+model_id,params_m,license_hf,created,langs,ko_official,verdict,evidence
+CohereLabs/cohere-transcribe-2.0,2150,apache-2.0,2026-12-04,14,yes,"별도 후보 (클라우드 시험, 선정 제외)",HF 카드 + README. 직접 측정 완료 (ko/en/ja 18개)
+Qwen/Qwen3-ASR-1.7B,1700,apache-2.0,2026-01-28,30,yes,"별도 후보 (클라우드 시험, 선정 제외)",HF 카드 + README. 직접 측정 완료 (ko/en/ja 18개)
+openai/whisper-large-v3,1550,apache-2.0,2023-11-07,99,yes,"별도 후보 (클라우드 시험, 선정 제외)",HF 카드. 직접 측정 완료 (ko/en/ja 18개)
+microsoft/Phi-4-multimodal-instruct,4300,mit,2025-02-24,multilingual,yes,보류 (미측정),HF 카드. 전용 ASR이 아닌 멀티모달 LLM이라 전사 품질·타임스탬프 경로가 다름
+mistralai/Voxtral-Small-24B-2507,24000,apache-2.0,2025-07-??,8,no,제외 (한국어 공식 미지원),Apache-2.0은 논문·README로 확인. 언어는 en/fr/de/es/it/pt/nl/hi 8개. FLEURS 표에는 ko CER 6.75가 있으나 공식 지원 아님
+nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B,30000,other,2026-10-07,40,yes,제외 (라이선스),HF 카드 license other (OpenMDW-1.1). 한국어 포함하나 MIT/Apache 조건 미충족
+Qwen/Qwen2-Audio-7B,7000,apache-2.0,2024-07-16,1,no,제외 (한국어 미지원),HF 카드 language en만
+zai-org/GLM-ASR-Nano-2512,미확인,mit,2025-12-09,2,no,제외 (한국어 미지원),HF 카드 language en/zh만
+FunAudioLLM/Fun-ASR-MLT-Nano,미확인,미확인,미확인,미확인,미확인,보류 (401),HF API 401로 라이선스·언어 미확인
+Musci-ASR,미확인,미확인,미확인,미확인,미확인,보류 (401),HF API 401. Cohere 표에는 Open ASR 9-set 5.70% 기록 있음

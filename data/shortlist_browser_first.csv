@@ -1,0 +1,8 @@
+model_id,license_hf,created,params_m,fleurs_ko_cer_pct,fleurs14_avg_cer_ko_wer_pct,browser_path
+CohereLabs/cohere-transcribe-2.0-nano,apache-2.0,2026-12-04,450,2.67,4.51,"ONNX Runtime Web WebGPU (community ONNX q4, Earshot)"
+CohereLabs/cohere-transcribe-2.0,apache-2.0,2026-12-04,2150,2.28,2.99,"ONNX q4 large (Earshot, community)"
+Qwen/Qwen3-ASR-1.7B,apache-2.0,2026-01-28,1700,2.67,6.83,PyTorch/vLLM (ONNX 브라우저 미확인)
+Qwen/Qwen3-ASR-0.6B,apache-2.0,2026-01-28,600,3.28,11.82,"Community ONNX WebGPU (kaptionai/qwen3-asr-web, onnxruntime-web)"
+openai/whisper-large-v3-turbo,mit,2024-10-01,809,2.68,4.58,Transformers.js / ONNX (established)
+openai/whisper-large-v3,apache-2.0,2023-11-07,1550,2.69,5.31,ONNX (local/browser)
+CohereLabs/cohere-transcribe-03-2026,apache-2.0,2026-03-24,2000,3.78,5.33,transformers (README: 03-2026 results via transformers)

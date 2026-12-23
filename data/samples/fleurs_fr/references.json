@@ -1,0 +1,37 @@
+[
+  {
+    "file": "fr_00.wav",
+    "id": 1987,
+    "duration_s": 10.2,
+    "reference": "l'accident a eu lieu en terrain montagneux et il semblerait que cela ait été causé par un incendie malveillant",
+    "source": "10043298898524273336.wav"
+  },
+  {
+    "file": "fr_02.wav",
+    "id": 1857,
+    "duration_s": 8.28,
+    "reference": "il a ajouté qu’« on ne devrait cependant pas leur demander d’assumer des obligations qui dépassent leur stade de développement leur responsabilité et leurs capacités. »",
+    "source": "10138021779681596478.wav"
+  },
+  {
+    "file": "fr_03.wav",
+    "id": 1913,
+    "duration_s": 10.2,
+    "reference": "le rugissement du tigre ne ressemble pas au rugissement ample du lion mais plutôt à une phrase dont les mots seraient des cris et des grondements",
+    "source": "10143749263702132703.wav"
+  },
+  {
+    "file": "fr_04.wav",
+    "id": 2004,
+    "duration_s": 8.34,
+    "reference": "le même mois un autre avion de ligne a fait une sortie de piste à mashhad et a heurté un mur tuant ainsi dix-sept personnes",
+    "source": "10166091086920486572.wav"
+  },
+  {
+    "file": "fr_05.wav",
+    "id": 1853,
+    "duration_s": 7.2,
+    "reference": "giancarlo fisichella a perdu le contrôle de sa voiture et a terminé la course peu après le démarrage",
+    "source": "10174413140250646001.wav"
+  }
+]

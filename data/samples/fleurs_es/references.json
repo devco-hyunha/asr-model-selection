@@ -1,0 +1,37 @@
+[
+  {
+    "file": "es_00.wav",
+    "id": 2001,
+    "duration_s": 12.84,
+    "reference": "se recomienda enfáticamente a los viajeros que se informen sobre cualquier riesgo de clima extremo en el área que visitan dado que ello puede afectar sus planes de viaje",
+    "source": "1001146817223348054.wav"
+  },
+  {
+    "file": "es_02.wav",
+    "id": 1764,
+    "duration_s": 9.72,
+    "reference": "fue tanta la cantidad de gente que se concentró que no todos pudieron acceder al funeral en la plaza de san pedro",
+    "source": "1008205615316519958.wav"
+  },
+  {
+    "file": "es_03.wav",
+    "id": 1770,
+    "duration_s": 8.58,
+    "reference": "esto parece tener sentido ya que en la tierra no se percibe su movimiento ¿cierto?",
+    "source": "10084850086754329587.wav"
+  },
+  {
+    "file": "es_04.wav",
+    "id": 1799,
+    "duration_s": 10.62,
+    "reference": "carpanedo participó en dos carreras individuales del campeonato aparte de la competencia del miércoles",
+    "source": "10107325335956726764.wav"
+  },
+  {
+    "file": "es_05.wav",
+    "id": 1820,
+    "duration_s": 9.78,
+    "reference": "hoy en día las personas escriben mensajes en las pantallas de sus computadoras no tienen la necesidad de siquiera aproximarse a un sacapuntas",
+    "source": "1013662909103347734.wav"
+  }
+]

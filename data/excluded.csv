@@ -1,0 +1,10 @@
+model_id,license_hf,created,reason
+nvidia/parakeet-tdt-0.6b-v3,cc-by-4.0,2025-08-04,라이선스 제외 (요청: MIT/MITNC/Apache-2.0만). 한국어 없음 (25개 언어에 ko 미포함)
+nvidia/parakeet-tdt-0.6b-v2,cc-by-4.0,2025-04-15,라이선스 제외 + 영어 전용
+nvidia/canary-1b-flash,cc-by-4.0,2025-03-07,라이선스 제외. 한국어 없음 (en/de/es/fr)
+FunAudioLLM/SenseVoiceSmall,other,2024-07-03,HF 카드 라이선스 other (model-license). MIT/Apache 확인 불가로 제외. 한국어 지원하나 라이선스 우선
+UsefulSensors/moonshine-base,mit,2024-11-02,영어 전용. 한국어 전사 불가
+distil-whisper/distil-large-v3.5,mit,2024-12-05,영어 전용 (distilled from Whisper). 한국어 부적합
+ibm-granite/granite-speech-3.3-2b,apache-2.0,2025-04-28,한국어 없음 (en/fr/de/es/pt)
+mistralai/Voxtral_Mini_3B_2507,미확인,미확인,HF API 401 (게이트/접근 제한). 라이선스·언어 미확인으로 채택 보류
+UsefulSensors/moonshine-large,미확인,미확인,HF API 401. 라이선스·언어 미확인으로 채택 보류
